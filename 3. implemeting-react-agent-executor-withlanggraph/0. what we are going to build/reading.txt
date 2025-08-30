@@ -1,0 +1,3 @@
+1. langgraph: https://langchain-ai.github.io/langgraph/concepts/
+2. React sync research: https://arxiv.org/pdf/2210.03629
+3. Git hub: https://github.com/emarco177/react-langgraph

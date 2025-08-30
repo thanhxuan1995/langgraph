@@ -1,0 +1,2 @@
+1. Langgraph cloud: https://langchain-ai.github.io/langgraph/concepts/#langgraph-platform
+2. advance: https://github.com/emarco177/langgaph-course

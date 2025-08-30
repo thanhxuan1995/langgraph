@@ -1,0 +1,2 @@
+1. reaing: https://blog.langchain.dev/langgraph-studio-the-first-agent-ide/
+2. repos: https://github.com/langchain-ai/langgraph-studio?ref=blog.langchain.dev

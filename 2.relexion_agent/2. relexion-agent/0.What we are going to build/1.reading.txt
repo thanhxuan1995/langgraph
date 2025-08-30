@@ -1,0 +1,5 @@
+1. reading relexion: https://arxiv.org/pdf/2303.11366
+2. reflection agents: https://blog.langchain.dev/reflection-agents/
+3. Tavily: https://tavily.com/
+4. Git hub: https://github.com/emarco177/reflexion
+

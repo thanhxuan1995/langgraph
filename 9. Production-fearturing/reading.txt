@@ -1,0 +1,3 @@
+1. copilot kit: https://www.copilotkit.ai/
+2. co-agent by copilot kit: https://docs.copilotkit.ai/coagents
+3. co-agent with langgraph: https://www.youtube.com/watch?v=nBephBv4zr0

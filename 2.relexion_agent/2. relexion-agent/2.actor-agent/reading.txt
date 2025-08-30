@@ -1,0 +1,2 @@
+1. https://python.langchain.com/docs/how_to/tool_calling/
+2. https://github.com/emarco177/reflexion

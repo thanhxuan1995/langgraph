@@ -1,0 +1,3 @@
+1. https://github.com/assafelovic/gpt-researcher
+2. official web: https://gptr.dev/
+3. multi agent architect: https://github.com/assafelovic/gpt-researcher/tree/master/multi_agents
